@@ -36,8 +36,8 @@ I'm a passionate Web Designing student interested in building modern, responsive
 
 ## 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here.
-- GitHub: Add your GitHub profile URL here.
+- LinkedIn: www.linkedin.com/in/thamieem-aslam-m-345342333
+- GitHub: 
 
 ---
 ⭐ Thanks for visiting my GitHub profile!
